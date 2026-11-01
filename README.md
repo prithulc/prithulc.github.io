@@ -43,6 +43,7 @@ I'm a PhD candidate in the [Wild Immunology Lab](https://wildimmunity.com/people
 - ABC Science - News article: [Why bird flu poses a high risk to many Australian native mammals](https://www.abc.net.au/news/science/2026-06-24/native-marsupials-bird-flu-risk/106537852)
 - BBC Unexpected Elements – Podcast feature: [Science down under](https://www.bbc.co.uk/programmes/w3ct72x8)
 - The Scientist – Article: [A Hell of a Disease: Can Science Save the Tasmanian Devil?](https://www.the-scientist.com/a-hell-of-a-disease-can-science-save-the-tasmanian-devil-73740)
+- Infobae Argentina – Article: [Australia evalúa vacunas comestibles para proteger a la fauna silvestre de la gripe aviar](https://www.infobae.com/salud/ciencia/2026/08/30/australia-evalua-vacunas-comestibles-para-proteger-a-la-fauna-silvestre-de-la-gripe-aviar/)
 
 ## Conferences
 - The Australian Mammal Society and The Australasian Bat Society Joint Conference 2026 (Oral presentation)
