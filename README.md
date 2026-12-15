@@ -39,6 +39,7 @@ I'm a PhD candidate in the [Wild Immunology Lab](https://wildimmunity.com/people
 - <u>Chaturvedi, P.</u>, & Pokhriyal, H. (2025). **Parameter estimation of the four-parameter Harris extended Weibull distribution with applications to real-life data.** arXiv preprint arXiv:2509.26162. [https://doi.org/10.48550/arXiv.2509.26162](https://doi.org/10.48550/arXiv.2509.26162)
 
 ## Media 
+- Animal Sanctuary - Network 10's Television Series: [Episode 5: A Tale of Two Birds](https://10.com.au/show/the-animal-sanctuary#signin) 
 - The Conversation - News article: [Iconic Australian mammals could be at real risk from bird flu. Could we protect them using vaccines in baits?](https://doi.org/10.64628/AA.9q77cexrw)
 - ABC Science - News article: [Why bird flu poses a high risk to many Australian native mammals](https://www.abc.net.au/news/science/2026-06-24/native-marsupials-bird-flu-risk/106537852)
 - BBC Unexpected Elements – Podcast feature: [Science down under](https://www.bbc.co.uk/programmes/w3ct72x8)
